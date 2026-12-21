@@ -1,5 +1,3 @@
-- 👋 Hi, I’m @BrillyBril
-- I am interested in all things technical, from computers, to code, to automation; whatever is thrown my way
-- I Currently Study Information Technology
-- My Coding Skills are beginner-intermediate, but range from HTML to Python
-- Thank you For viewing my projects
+Hi, I'm Bril. I study IT at the University of Toledo and work as a support and field technician at an MSP.
+
+I mostly mess around with networking, self-hosting, Linux and hardware. The code here is mainly Python and web stuff, a lot of it from when I was learning.
